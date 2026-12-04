@@ -1,0 +1,27 @@
+:root {
+    --duration-fast: 150ms;
+    --duration-base: 150ms;
+
+    --ease-base: ease;
+
+    --transition-color:
+        color var(--duration-base) var(--ease-base),
+        background-color var(--duration-base) var(--ease-base),
+        border-color var(--duration-base) var(--ease-base);
+
+    --transition-opacity: opacity var(--duration-base) var(--ease-base);
+
+    --transition-transform: transform var(--duration-base) var(--ease-base);
+
+    --transition-position:
+        top var(--duration-base) var(--ease-base),
+        left var(--duration-base) var(--ease-base),
+        right var(--duration-base) var(--ease-base),
+        bottom var(--duration-base) var(--ease-base);
+
+    --transition-size:
+        width var(--duration-base) var(--ease-base),
+        height var(--duration-base) var(--ease-base);
+
+    --transition-all: all var(--duration-base) var(--ease-base);
+}

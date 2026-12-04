@@ -1,0 +1,24 @@
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+
+    .logo__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: var(--size-md);
+        height: var(--size-md);
+
+        background-color: var(--color-text);
+
+        color: var(--color-text-inverse);
+
+        border-radius: var(--radius-md);
+    }
+
+    .logo__text {
+        color: var(--color-accent);
+    }
+}

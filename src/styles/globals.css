@@ -1,8 +1,32 @@
-@import './colors.css';
-@import './sizes.css';
-@import './typography.css';
+@import "./reset.css";
+
+@import "./colors.css";
+@import "./sizes.css";
+@import "./spaces.css";
+@import "./radius.css";
+@import "./typography.css";
+@import "./transitions.css";
+
+:root {
+  --font-family: "Inter Variable", sans-serif;
+}
 
 body {
+  font-family: var(--font-family);
   background-color: var(--color-background);
-  color: var(--color-text);
+}
+
+.flex-between-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: var(--space-md);
+
+  section {
+    display: flex;
+    align-items: center;
+
+    gap: var(--space-md);
+  }
 }
