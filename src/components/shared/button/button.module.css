@@ -36,6 +36,20 @@
     border-radius: var(--radius-full);
   }
 
+  &.button--small {
+    padding: 0;
+    height: var(--size-sm);
+    min-width: var(--size-sm);
+
+    &.button--with-label {
+      padding: 0 var(--space-sm);
+    }
+
+    &.button--with-left-icon.button--with-label {
+      padding: 0 var(--space-md) 0 var(--space-sm);
+    }
+  }
+
   &.primary {
     background-color: var(--color-accent);
 
@@ -65,6 +79,24 @@
 
     &.active {
       background-color: var(--color-surface-secondary);
+    }
+  }
+
+  &.danger {
+    background-color: var(--color-danger-background);
+
+    .button__label,
+    .button__icon {
+      color: var(--color-danger-text);
+    }
+
+    &:hover {
+      background-color: var(--color-danger-text);
+
+      .button__label,
+      .button__icon {
+        color: var(--color-text-inverse);
+      }
     }
   }
 

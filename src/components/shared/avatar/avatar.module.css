@@ -6,10 +6,18 @@
     flex-shrink: 0;
 
     border-radius: var(--radius-full);
+    border: 1px solid var(--color-border-strong);
 
     background-color: var(--color-surface-tertiary);
 
     color: var(--color-text);
 
+    transition: var(--transition-color);
+
     cursor: pointer;
+}
+
+.avatar:hover,
+button[aria-expanded="true"] > .avatar {
+    border-color: var(--color-border-hover);
 }

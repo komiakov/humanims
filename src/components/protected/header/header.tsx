@@ -3,8 +3,9 @@ import styles from "./header.module.css";
 
 import Logo from "@/components/shared/logo/logo";
 import Button from "@/components/shared/button/button";
-import Avatar from '@/components/shared/avatar/avatar'
-import Nav from "@/components/protected/nav/nav"
+import Avatar from "@/components/shared/avatar/avatar";
+import Nav from "@/components/protected/nav/nav";
+import Dropdown from "@/components/shared/dropdown/dropdown";
 
 export default function Header() {
   return (
@@ -26,7 +27,51 @@ export default function Header() {
           />
           <Button iconLeft="solar:bell-linear" variant="transparent" disabled />
 
-          <Avatar firstName="Andrii" lastName="Komiakov" />
+          <Dropdown
+            trigger={<Avatar firstName="Andrii" lastName="Komiakov" />}
+            triggerLabel="Account menu"
+          >
+            <div className={styles["user-menu"]}>
+              <div className={styles["user-menu__info"]}>
+                <span className={`${styles["user-menu__info__label"]} ft-label`}>SIGNED IN AS</span>
+                <span className={`${styles["user-menu__info__name"]} ft-h4`}>Andrii KOMIAKOV</span>
+                <span className={`${styles["user-menu__info__email"]} ft-label`}>andrii.komiakov@icloud.com</span>
+              </div>
+              <hr />
+              <Button
+                label="Settings"
+                variant="transparent"
+                iconLeft="solar:settings-linear"
+                small
+              />
+              <Button
+                label="License"
+                variant="transparent"
+                iconLeft="solar:ticket-linear"
+                small
+              />
+              <hr />
+              <Button
+                label="Documentation"
+                variant="transparent"
+                iconLeft="solar:notebook-2-linear"
+                small
+              />
+              <Button
+                label="Support"
+                variant="transparent"
+                iconLeft="solar:chat-square-question-mark-linear"
+                small
+              />
+              <hr />
+              <Button
+                label="Log Out"
+                variant="danger"
+                iconLeft="solar:logout-linear"
+                small
+              />
+            </div>
+          </Dropdown>
         </section>
       </div>
 

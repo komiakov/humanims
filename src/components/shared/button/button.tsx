@@ -11,11 +11,12 @@ type ButtonProps = {
   label?: string;
   iconLeft?: IconName;
   iconRight?: IconName;
-  variant?: "primary" | "transparent";
+  variant?: "primary" | "transparent" | "danger";
   type?: "button" | "submit" | "reset";
   disabled?: boolean;
   loading?: boolean;
   active?: boolean;
+  small?: boolean;
   className?: string;
 };
 
@@ -30,6 +31,7 @@ export default function Button({
   disabled = false,
   loading = false,
   active = false,
+  small = false,
 }: ButtonProps) {
   const isDisabled = disabled || loading;
 
@@ -41,6 +43,7 @@ export default function Button({
     label && styles["button--with-label"],
     label && iconLeft && styles["button--with-left-icon"],
     disabled && styles["button--disabled"],
+    small && styles["button--small"],
   ]
     .filter(Boolean)
     .join(" ");

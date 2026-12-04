@@ -18,6 +18,11 @@
   font-weight: 600;
 }
 
+.ft-label {
+  font-size: 12px;
+  font-weight: 400;
+}
+
 .ft-button {
   font-size: 12px;
   font-weight: 500;
