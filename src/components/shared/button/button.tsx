@@ -61,7 +61,6 @@ export default function Button({
         )}
       </Link>
     );
-  } else {
   }
 
   return (
