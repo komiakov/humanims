@@ -1,0 +1,25 @@
+.nav {
+    position: relative;
+    display: inline-flex;
+    align-items: flex-start;
+
+    gap: var(--space-xs);
+    padding-bottom: var(--space-md);
+}
+
+.indicator {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    border-radius: var(--radius-full) var(--radius-full) 0 0;
+    background-color: var(--color-accent);
+    pointer-events: none;
+    transition: var(--transition-transform), var(--transition-size);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .indicator {
+        transition: none;
+    }
+}

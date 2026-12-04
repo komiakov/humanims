@@ -3,7 +3,7 @@
   align-items: center;
   justify-content: center;
 
-  gap: var(--space-lg);
+  gap: var(--space-md);
 
   height: var(--size-md);
   min-width: var(--size-md);
@@ -55,11 +55,16 @@
       color: var(--color-text-tertiary);
     }
 
-    &:hover {
+    &:hover,
+    &.active {
       .button__label,
       .button__icon {
         color: var(--color-text);
       }
+    }
+
+    &.active {
+      background-color: var(--color-surface-secondary);
     }
   }
 

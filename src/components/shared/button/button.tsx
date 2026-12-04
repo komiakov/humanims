@@ -15,6 +15,8 @@ type ButtonProps = {
   type?: "button" | "submit" | "reset";
   disabled?: boolean;
   loading?: boolean;
+  active?: boolean;
+  className?: string;
 };
 
 export default function Button({
@@ -22,16 +24,20 @@ export default function Button({
   label,
   iconLeft,
   iconRight,
+  className,
   variant = "primary",
   type = "button",
   disabled = false,
   loading = false,
+  active = false,
 }: ButtonProps) {
   const isDisabled = disabled || loading;
 
-  const className = [
+  const classes = [
+    className,
     styles.button,
     styles[variant],
+    active && styles.active,
     label && styles["button--with-label"],
     label && iconLeft && styles["button--with-left-icon"],
     disabled && styles["button--disabled"],
@@ -41,7 +47,7 @@ export default function Button({
 
   if (isDisabled) {
     return (
-      <span className={className}>
+      <span className={classes}>
         {iconLeft && <Icon className={styles.button__icon} name={iconLeft} />}
 
         {label && (
@@ -53,7 +59,7 @@ export default function Button({
 
   if (href) {
     return (
-      <Link href={href} className={className}>
+      <Link href={href} className={classes} aria-current={active ? "page" : undefined}>
         {iconLeft && <Icon className={styles.button__icon} name={iconLeft} />}
 
         {label && (
@@ -65,7 +71,7 @@ export default function Button({
 
   return (
     <button
-      className={className}
+      className={classes}
       type={type}
       disabled={isDisabled}
       aria-busy={loading}

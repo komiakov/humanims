@@ -1,13 +1,33 @@
 .header {
+  display: grid;
+  gap: var(--space-md);
+
   background-color: var(--color-surface);
 
   border-bottom: 1px solid var(--color-border);
 
   .header__top{
-    padding: var(--space-md);
+    align-items: start;
+    padding: var(--space-md) var(--space-md) 0;
+  }
+
+  .header__topNav {
+    display: none;
   }
 
   .header__bottom {
+    padding: var(--space-md) var(--space-md) 0;
 
+    border-top: 1px solid var(--color-border);
+  }
+
+  @media (min-width: 721px) {
+    .header__topNav {
+      display: flex;
+    }
+
+    .header__bottom {
+      display: none;
+    }
   }
 }
