@@ -1,0 +1,15 @@
+.avatar {
+    display: inline-grid;
+    place-items: center;
+    inline-size: var(--size-md, 36px);
+    block-size: var(--size-md, 36px);
+    flex-shrink: 0;
+
+    border-radius: var(--radius-full);
+
+    background-color: var(--color-surface-tertiary);
+
+    color: var(--color-text);
+
+    cursor: pointer;
+}
