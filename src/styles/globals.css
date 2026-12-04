@@ -1,0 +1,8 @@
+@import './colors.css';
+@import './sizes.css';
+@import './typography.css';
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
