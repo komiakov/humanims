@@ -82,6 +82,30 @@
     }
   }
 
+  &.secondary {
+    background-color: var(--color-surface);
+    border-color: var(--color-border-strong);
+
+    .button__label,
+    .button__icon {
+      color: var(--color-text-tertiary);
+    }
+
+    &:hover,
+    &.active {
+      border-color: var(--color-border-hover);
+
+      .button__label,
+      .button__icon {
+        color: var(--color-text);
+      }
+    }
+
+    &.active {
+      background-color: var(--color-surface-secondary);
+    }
+  }
+
   &.danger {
     background-color: var(--color-danger-background);
 
@@ -96,6 +120,16 @@
       .button__label,
       .button__icon {
         color: var(--color-text-inverse);
+      }
+    }
+  }
+
+  &.button--hide-label-mobile {
+    @media (max-width: 719.9px) {
+      padding: 0 !important;
+
+      .button__label {
+        display: none;
       }
     }
   }

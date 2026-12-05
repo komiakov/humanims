@@ -43,12 +43,14 @@ export default function Header() {
                 variant="transparent"
                 iconLeft="solar:settings-linear"
                 small
+                disabled
               />
               <Button
                 label="License"
                 variant="transparent"
                 iconLeft="solar:ticket-linear"
                 small
+                disabled
               />
               <hr />
               <Button
@@ -56,12 +58,14 @@ export default function Header() {
                 variant="transparent"
                 iconLeft="solar:notebook-2-linear"
                 small
+                disabled
               />
               <Button
                 label="Support"
                 variant="transparent"
                 iconLeft="solar:chat-square-question-mark-linear"
                 small
+                disabled
               />
               <hr />
               <Button
@@ -69,6 +73,7 @@ export default function Header() {
                 variant="danger"
                 iconLeft="solar:logout-linear"
                 small
+                disabled
               />
             </div>
           </Dropdown>

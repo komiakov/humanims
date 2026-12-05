@@ -1,0 +1,18 @@
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    padding: var(--space-md);
+}
+
+.copy {
+    display: grid;
+    gap: 0;
+    color: var(--color-text);
+}
+
+.description {
+    color: var(--color-text-secondary);
+}
